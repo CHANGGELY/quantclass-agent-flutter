@@ -44,6 +44,8 @@ Flutter UI
 
 模型包不放入 Git 仓库。请在 GitHub Release 中下载 `QuantClassAgent_Offline.7z.*` 分卷，全部下载到同一目录后解压，再运行 `install_windows.bat`。
 
+如果 Release 提供的是 `.part01`、`.part02` 这类原始分卷，请先下载 `merge_release_asset.ps1`，在同一目录执行合并脚本生成 `QuantClassAgent_Offline.7z`，再解压安装。
+
 ## Android 构建前置条件
 
 - Flutter SDK 3.12 或兼容版本。
